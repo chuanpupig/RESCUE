@@ -19,6 +19,8 @@ Supply two ordered JSON arrays. Each row needs an integer `id`, a `question` and
 
 End each solution with `Final Answer: <number>`. The default repair split uses the first 155 rows for training and the last 50 for validation. Keep test questions separate.
 
+The number of examples used for training and internal evaluation may vary across tasks, models, and repair stages.
+
 ## Usage
 
 Run each stage separately from the repository root. Inspect its outputs before starting the next stage.
